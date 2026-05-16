@@ -1,0 +1,41 @@
+{
+  "name": "js-boilerplate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --watch './' --ext js --exec node index.js",
+    "start": "node index.js",
+    "test": "jest --watchAll",
+    "prisma:generate": "prisma generate",
+    "prisma:db-push": "prisma db push",
+    "prisma:migrate": "prisma migrate dev --name init"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shrinivas-1111/node-js-boilerplate.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shrinivas-1111/node-js-boilerplate/issues"
+  },
+  "homepage": "https://github.com/shrinivas-1111/node-js-boilerplate#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "latest",
+    "express": "^5.1.0",
+    "morgan": "^1.10.0",
+    "@prisma/client": "latest",
+    "pg": "latest",
+    "bcryptjs": "latest",
+    "jsonwebtoken": "latest"
+  },
+  "devDependencies": {
+    "babel-jest": "^30.0.4",
+    "jest": "^30.0.4",
+    "nodemon": "^3.1.10",
+    "prisma": "latest"
+  }
+}
